@@ -1,0 +1,25 @@
+{
+  "name": "sports-signal-tg-bot",
+  "version": "1.0.0",
+  "main": "src/app.ts",
+  "scripts": {
+    "test": "npx ts-node src/scripts/testParser.ts",
+    "gmail:auth": "npx ts-node src/scripts/getGmailToken.ts",
+    "start": "npx ts-node src/app.ts",
+    "start:fresh": "npx ts-node src/app.ts --skip-history"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Repost sports betting signals from Gmail to Telegram",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "dotenv": "^17.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "googleapis": "^157.0.0",
+    "telegraf": "^4.16.3"
+  }
+}
